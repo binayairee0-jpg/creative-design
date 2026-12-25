@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>UNBOUND — Creative Design Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#101010;--paper:#f1efe9;--muted:#96948e;--line:#33332f;--acid:#d5ff3f;--orange:#ff5b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:'Space Grotesk',Arial,sans-serif}a{color:inherit;text-decoration:none}.mono{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}.wrap{width:min(1220px,calc(100% - 48px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.07em;font-size:24px}.brand span{color:var(--acid)}.navlinks{display:flex;gap:30px;color:#c4c2bc;font-size:13px}.navlinks a:hover{color:var(--acid)}.menu{display:none}
+.hero{min-height:690px;padding:105px 0 75px;position:relative;overflow:hidden}.eyebrow{color:var(--acid);display:flex;align-items:center;gap:12px}.dot{width:7px;height:7px;background:var(--acid);border-radius:50%;display:inline-block;box-shadow:0 0 14px var(--acid)}
+h1{font-size:clamp(68px,12.2vw,164px);line-height:.79;letter-spacing:-.095em;margin:48px 0 34px;font-weight:700;max-width:1050px}h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--paper)}h1 .acid{color:var(--acid)}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.intro{max-width:370px;color:#b3b1aa;font-size:15px;line-height:1.65}.scroll{color:var(--muted);display:flex;gap:12px;align-items:center}.orb{position:absolute;width:230px;height:230px;border-radius:50%;right:8%;top:150px;background:radial-gradient(circle at 35% 30%,#efff9b,#b5df21 32%,#5c7514 62%,#20230e 75%);filter:drop-shadow(0 0 70px #caff3430);opacity:.9}.orb:after{content:"";position:absolute;inset:13px;border:1px solid #efffa5a0;border-radius:50%;transform:rotate(-25deg) scaleX(.55)}
+.section-head{display:flex;justify-content:space-between;align-items:end;padding:25px 0;border-top:1px solid var(--line);margin-top:30px}.section-head h2{font-size:clamp(36px,6vw,70px);letter-spacing:-.07em;margin:0}.section-head p{color:var(--muted);max-width:240px;line-height:1.5;font-size:13px}
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{min-width:0}.art{height:430px;position:relative;overflow:hidden;background:#222}.project:nth-child(2){margin-top:95px}.project:nth-child(4){margin-top:95px}.meta{display:flex;justify-content:space-between;padding:15px 2px 25px}.meta strong{font-size:17px}.meta span{color:var(--muted);font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em}
+.poster{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}.poster-a{background:#f04d2d;color:#171714}.poster-a .big{font-size:clamp(72px,10vw,130px);font-weight:700;letter-spacing:-.11em;line-height:.75;text-align:center;z-index:2}.poster-a .sun{position:absolute;width:220px;height:220px;border-radius:50%;background:#f5d83d;right:8%;top:9%;mix-blend-mode:screen}.poster-a .stripe{position:absolute;width:150%;height:28px;background:#171714;transform:rotate(-35deg);bottom:20%}
+.poster-b{background:#d9e4d2;color:#1c332d}.poster-b .type{font-size:clamp(56px,8vw,105px);font-weight:700;line-height:.76;letter-spacing:-.1em;z-index:2}.poster-b .ring{position:absolute;width:290px;height:290px;border:35px solid #f06b45;border-radius:50%;right:-30px;bottom:-60px}.poster-b .tiny{position:absolute;top:24px;left:24px;font:10px 'DM Mono';letter-spacing:.1em}
+.poster-c{background:#f1eee5;color:#171717}.poster-c .type{font-size:clamp(55px,8vw,105px);font-weight:700;letter-spacing:-.1em;line-height:.8;text-align:center;z-index:2}.poster-c .star{position:absolute;color:#d4ff3e;font-size:250px;right:-20px;top:-65px;text-shadow:4px 4px #171717}
+.poster-d{background:#1e283e;color:#f6f0df}.poster-d .type{font-size:clamp(52px,8vw,100px);font-weight:700;letter-spacing:-.1em;line-height:.8;text-align:center;z-index:2}.poster-d .disc{position:absolute;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,#ff653e 0 2px,#1e283e 3px 10px);left:-70px;bottom:-90px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 0}.about h2{font-size:clamp(45px,7vw,86px);line-height:.88;letter-spacing:-.08em;margin:0}.about h2 span{color:var(--acid)}.about-copy{align-self:end;color:#b5b3ac;line-height:1.75;font-size:16px;max-width:470px}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.skills span{border:1px solid #45453f;padding:10px 13px;border-radius:30px;font:10px 'DM Mono';text-transform:uppercase;color:#d2d0c9}
+.contact{background:var(--acid);color:#141414;padding:80px 0 35px}.contact .mono{color:#343b1b}.contact h2{font-size:clamp(58px,11vw,140px);letter-spacing:-.1em;line-height:.82;margin:40px 0}.contact-row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #8da52d;padding-top:20px;gap:20px}.email{font-size:18px;font-weight:600;border-bottom:1px solid #141414;padding-bottom:5px}.footer{display:flex;justify-content:space-between;padding-top:35px;font:10px 'DM Mono';text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}.project .art{transition:transform .5s}.project:hover .art{transform:scale(.985)}
+@media(max-width:700px){.wrap{width:min(100% - 32px,1220px)}nav{height:65px}.navlinks{gap:14px;font-size:11px}.hero{min-height:590px;padding:90px 0 55px}.orb{width:130px;height:130px;right:3%;top:170px;opacity:.55}h1{font-size:clamp(66px,17vw,112px);margin:65px 0 35px}.hero-bottom{align-items:start;flex-direction:column}.scroll{margin-top:15px}.section-head{align-items:start;flex-direction:column;gap:5px}.section-head p{margin:0}.work-grid{grid-template-columns:1fr;gap:5px}.project:nth-child(n){margin-top:0}.art{height:360px}.about{grid-template-columns:1fr;gap:30px;padding:85px 0}.contact{padding:65px 0 25px}.contact-row,.footer{align-items:flex-start;flex-direction:column}.contact h2{font-size:clamp(58px,15vw,100px)}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav><a class="brand" href="#">UN<span>/</span>BOUND<span>.</span></a><div class="navlinks"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT ↗</a></div></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div class="orb"></div><div class="eyebrow mono"><i class="dot"></i> INDEPENDENT CREATIVE DESIGNER · AVAILABLE FOR PROJECTS</div>
+<h1>IDEAS<br>WITHOUT<br><span class="outline">A</span> <span class="acid">FRAME.</span></h1>
+<div class="hero-bottom"><p class="intro">I turn bold ideas into visual experiences. Exploring the space between graphic design, visual identity, digital art and culture.</p><div class="scroll mono">SCROLL TO EXPLORE <span>↓</span></div></div>
+</section>
+<section class="wrap" id="work">
+<div class="section-head reveal"><div><div class="mono" style="color:var(--acid);margin-bottom:12px">01 / SELECTED EXPERIMENTS</div><h2>Visual playground.</h2></div><p>A collection of concepts, compositions and visual experiments. Made to stand out, not fit in.</p></div>
+<div class="work-grid">
+<article class="project reveal"><div class="art"><div class="poster poster-a"><div class="sun"></div><div class="big">MAKE<br>NOISE.</div><div class="stripe"></div></div></div><div class="meta"><strong>Make Noise</strong><span>01 — Poster / Type</span></div></article>
+<article class="project reveal"><div class="art"><div class="poster poster-b"><div class="tiny">FORM STUDY Nº 002 / 2026</div><div class="type">GROW<br>YOUR<br>OWN<br>WAY.</div><div class="ring"></div></div></div><div class="meta"><strong>Grow Your Own Way</strong><span>02 — Art direction</span></div></article>
+<article class="project reveal"><div class="art"><div class="poster poster-c"><div class="star">✳</div><div class="type">LESS<br>LOGIC.<br>MORE<br>MAGIC.</div></div></div><div class="meta"><strong>Less Logic, More Magic</strong><span>03 — Experimental type</span></div></article>
+<article class="project reveal"><div class="art"><div class="poster poster-d"><div class="disc"></div><div class="type">FUTURE<br>IS A<br>FEELING.</div></div></div><div class="meta"><strong>Future Is A Feeling</strong><span>04 — Digital composition</span></div></article>
+</div>
+</section>
+<section class="about wrap" id="about"><div class="reveal"><div class="mono" style="color:var(--acid);margin-bottom:25px">02 / THE CREATIVE MIND</div><h2>Curious<br>by nature.<br><span>Creative</span><br>by choice.</h2></div><div class="about-copy reveal"><p>Hey, I'm <strong>[YOUR NAME]</strong> — a designer in the making, collecting inspiration from music, culture, architecture and everyday life. I believe great design should make you feel something before it makes you think.</p><p>This is my space to experiment, break rules and build visual stories. Every project starts with curiosity and ends with a little bit of attitude.</p><div class="skills"><span>Graphic design</span><span>Typography</span><span>Poster art</span><span>Brand identity</span><span>Digital art</span><span>Creative direction</span></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="mono">03 / HAVE A GOOD IDEA?</div><h2>LET'S MAKE<br>IT REAL<span style="color:#fff">.</span></h2><div class="contact-row"><div><div class="mono">YOUR NEXT CREATIVE COLLAB STARTS HERE</div><p style="margin-bottom:0">Replace this with your email or social link.</p></div><a class="email" href="mailto:hello@example.com">hello@example.com ↗</a></div><div class="footer"><span>© 2026 UN/BOUND STUDIO</span><span>BUILT TO EXPERIMENT · MADE TO INSPIRE</span><a href="#">BACK TO TOP ↑</a></div></div></section>
+</main>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
